@@ -1,0 +1,30 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-items{
+    list-style-type: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-items > li{
+    padding: 10px;
+    cursor: pointer;
+}
+
+.nav-items > li:hover{
+    background-color: #f0f0f0;
+    border-radius: 5px;
+}
+.nav-logo{
+    width: 60px;
+}
+
+.footer-class{
+    background-color: #333;
+    color: white;
+}
